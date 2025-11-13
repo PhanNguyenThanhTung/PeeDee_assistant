@@ -66,5 +66,4 @@ Phạm Quốc Trung
 Lê Bùi Xuân Quang  
 Nguyễn Trí Thức
 
-## License
-[MIT](./LICENSE)
+
